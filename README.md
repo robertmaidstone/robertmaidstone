@@ -3,7 +3,7 @@
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.co.uk/citations?hl=en&user=DZsXj_8AAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-3482-3246)
 
-I'm a researcher in epidemiology and computational biology with 9 years' experience applying statistical, machine learning and computational methods to large-scale clinical, epidemiological and multi-omics datasets. My work spans methodology development, reproducible data science, causal inference and communicating complex evidence to clinical, policy and public audiences.
+I'm a health data scientist and medical statistician with over 10 years' experience applying statistical, machine learning and computational methods to large-scale clinical, epidemiological and multi-omics datasets. My background spans epidemiology, computational biology, methodological development and reproducible research. I’m currently applying this expertise to the development of data-driven digital health tools at WombWise.
 
 #### What I do:
 
@@ -14,11 +14,11 @@ I'm a researcher in epidemiology and computational biology with 9 years' experie
 - Communicating conclusions to policy and clinical audiences
 
 #### Skills I use:
-**Languages & Tools:** R (tidyverse, data.table, Bioconductor), Python, SQL, Stan, Git, Quarto
+**Languages & Tools:** R (tidyverse, data.table, Bioconductor), Python (pandas, NumPy, scikit-learn, FastAPI), SQL (PostgreSQL), Stan, Git, Quarto
 
-**Methods:** Epidemiology, survival analysis, causal inference, machine learning, Gaussian processes, Bayesian modelling
+**Methods:** Epidemiology, survival analysis, causal inference, machine learning, Gaussian processes, Bayesian modelling, multi-omics analysis.
 
-**Platforms:** HPC, UK Biobank, Our Future Health
+**Infrastructure & Platforms:** Docker, AWS (ECS, Fargate, ECR), HPC, UK Biobank, Our Future Health
 
 ## Featured Projects
 
