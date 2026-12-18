@@ -2,7 +2,6 @@
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.co.uk/citations?hl=en&user=DZsXj_8AAAAJ)
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-3482-3246)
-[![Website](https://img.shields.io/badge/Website-000000?logo=About.me&logoColor=white)](https://personalpages.manchester.ac.uk/staff/robert.maidstone/)
 
 I'm a researcher in epidemiology and computational biology with 9 years' experience applying statistical, machine learning and computational methods to large-scale clinical, epidemiological and multi-omics datasets. My work spans methodology development, reproducible data science, causal inference and communicating complex evidence to clinical, policy and public audiences.
 
